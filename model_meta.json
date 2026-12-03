@@ -1,0 +1,8 @@
+{
+  "total_rows_raw": 6607,
+  "total_rows_clean": 6607,
+  "total_columns": 20,
+  "mean_exam_score": 67.24,
+  "mae": 1.43,
+  "r2": 0.57
+}

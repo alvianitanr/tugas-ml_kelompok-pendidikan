@@ -1,2 +1,19 @@
+﻿# Python
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
+
+# Env/OS
+.env
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Project artifacts
+dataset_extract/
+archive.zip
+*.pkl
+
+# Streamlit
+.streamlit/secrets.toml
